@@ -1,0 +1,6 @@
+{
+  "name": "AUREL — Luxury Flagship Experience",
+  "description": "An editorial dark-luxury ecommerce experience featuring curated watches, leather bags, handcrafted footwear, haute parfumerie, and sculptural accessories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

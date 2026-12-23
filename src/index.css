@@ -1,0 +1,119 @@
+@import "tailwindcss";
+
+@theme {
+  --color-obsidian: #090909;
+  --color-obsidian-soft: #111111;
+  --color-surface: #181818;
+  --color-surface-elevated: #1f1f1f;
+  --color-ivory: #f3f0e9;
+  --color-muted: #92908b;
+  --color-champagne: #b99b72;
+  --color-champagne-soft: #cbb28e;
+  --color-hairline: #292929;
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+:root {
+  color-scheme: dark;
+  --aurel-bg: #090909;
+  --aurel-bg-secondary: #111111;
+  --aurel-surface: #181818;
+  --aurel-ivory: #f3f0e9;
+  --aurel-muted: #92908b;
+  --aurel-champagne: #b99b72;
+  --aurel-border: #292929;
+}
+
+html {
+  background-color: var(--aurel-bg);
+  color: var(--aurel-ivory);
+  font-family: var(--font-sans);
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  background-color: var(--aurel-bg);
+  color: var(--aurel-ivory);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+/* Dark-luxury optical polish */
+.aurel-scope {
+  background-color: var(--aurel-bg);
+  color: var(--aurel-ivory);
+  font-family: var(--font-sans);
+}
+
+.aurel-serif {
+  font-family: var(--font-serif);
+}
+
+.aurel-tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle luxury scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #090909;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #292929;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #403c36;
+}
+
+/* Editorial underline hover transition */
+.aurel-link-underline {
+  position: relative;
+  display: inline-block;
+}
+
+.aurel-link-underline::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  width: 100%;
+  height: 1px;
+  background-color: currentColor;
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.aurel-link-underline:hover::after,
+.aurel-link-underline:focus-visible::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+/* Refined focus ring */
+:focus-visible {
+  outline: 1px solid var(--aurel-champagne);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
